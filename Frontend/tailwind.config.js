@@ -6,7 +6,7 @@ module.exports = {
         "./components/**/*.{js,jsx,ts,tsx}"
     ],
     // 2. THIS IS THE MISSING PIECE
-    presets: [require("nativewind/preset")],
+    presets: [require("nativewind/dist/tailwind")],
     theme: {
         extend: {},
     },
